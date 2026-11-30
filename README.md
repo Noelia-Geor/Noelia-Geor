@@ -1,5 +1,8 @@
 <p align="center">
-  <a href="https://noeliasotovega.tech"><img src="assets/hero.svg" width="100%" alt="Noelia Soto Vega · AI Automation Engineer. Agentes de IA que convierten conversaciones en acciones reales."></a>
+  <a href="https://noeliasotovega.tech"><picture>
+    <source media="(max-width: 700px)" srcset="assets/portada-movil.svg">
+    <img src="assets/portada.svg" width="100%" alt="Noelia Soto Vega · AI Automation Engineer. Agentes de IA que convierten conversaciones en acciones reales: ejemplo de GEOR en WhatsApp.">
+  </picture></a>
 </p>
 
 <p align="center">
@@ -11,38 +14,24 @@
 
 <br>
 
-## Proyectos
+<picture>
+    <source media="(max-width: 700px)" srcset="assets/proyectos-movil.svg">
+    <img src="assets/proyectos.svg" width="100%" alt="Proyectos construidos: GEOR, agente de IA para WhatsApp en producción, y GeorLuna, workspace con IA en beta privada. Stack técnico por categorías.">
+  </picture>
 
-Dos sistemas reales, construidos de principio a fin: uno en producción y otro en beta privada.
-
-<a href="https://github.com/Noelia-Geor/WHATSAPP-AI-AGENT-N8N"><img src="assets/geor.svg" width="100%" alt="GEOR, agente de IA para WhatsApp en producción: WhatsApp, webhook protegido, n8n, OpenAI con salida JSON, validación en código y envío."></a>
-
-<p>
-  <a href="https://wa.me/34644820311?text=Hola%20GEOR%2C%20vengo%20desde%20el%20GitHub%20de%20Noelia%20y%20quiero%20probar%20c%C3%B3mo%20funcionas."><img src="assets/btn-demo.svg" height="44" alt="Probar la demo por WhatsApp"></a>&nbsp;
-  <a href="https://github.com/Noelia-Geor/WHATSAPP-AI-AGENT-N8N"><img src="assets/btn-codigo.svg" height="44" alt="Ver el código"></a>&nbsp;
-  <a href="https://noeliasotovega.tech/#geor"><img src="assets/btn-arquitectura.svg" height="44" alt="Arquitectura completa"></a>
-</p>
-
-<br>
-
-<a href="https://noeliasotovega.tech/#georluna"><img src="assets/georluna.svg" width="100%" alt="GeorLuna, workspace con IA para autónomos, en beta privada. Capturas de las pantallas Hoy y Negocio."></a>
-
-<p>
+<p align="center">
+  <a href="https://wa.me/34644820311?text=Hola%20GEOR%2C%20vengo%20desde%20el%20GitHub%20de%20Noelia%20y%20quiero%20probar%20c%C3%B3mo%20funcionas."><img src="assets/btn-demo.svg" height="44" alt="Probar la demo de GEOR por WhatsApp"></a>&nbsp;
+  <a href="https://github.com/Noelia-Geor/WHATSAPP-AI-AGENT-N8N"><img src="assets/btn-codigo.svg" height="44" alt="Ver el código de GEOR"></a>&nbsp;
   <a href="https://georluna.com"><img src="assets/btn-georluna.svg" height="44" alt="Ver GeorLuna"></a>&nbsp;
-  <a href="https://noeliasotovega.tech/#georluna"><img src="assets/btn-caso.svg" height="44" alt="Caso de estudio"></a>
+  <a href="https://noeliasotovega.tech/#georluna"><img src="assets/btn-caso.svg" height="44" alt="Caso de estudio de GeorLuna"></a>
 </p>
 
 <br>
 
-## Recorrido
-
-<img src="assets/recorrido.svg" width="100%" alt="Recorrido: de calidad y operaciones industriales (2020-2025) a AI Automation Engineer en GeorLabs (2026). Cómo trabajo: uso IA para acelerar el desarrollo; yo diseño la arquitectura, integro, pruebo y valido lo que llega a producción.">
-
-<br>
-
-## Stack técnico
-
-<img src="assets/stack.svg" width="100%" alt="Stack técnico: OpenAI, Claude, Groq, Whisper, n8n, webhooks, APIs REST, Supabase, PostgreSQL, Evolution API, Google APIs, TypeScript, Next.js, Git, Docker, VPS, EasyPanel, GitHub Actions, Sentry y Resend.">
+<picture>
+    <source media="(max-width: 700px)" srcset="assets/recorrido-movil.svg">
+    <img src="assets/recorrido.svg" width="100%" alt="Recorrido: AI Automation Engineer en GeorLabs (2026) y Calidad y Operaciones en el sector industrial (2020-2025). Formación: 4Geeks Academy y EADIC Canarias / EOI.">
+  </picture>
 
 <br>
 
@@ -60,10 +49,31 @@ Ejercicios y entregas del programa de [4Geeks Academy](https://4geeksacademy.com
 
 <br>
 
-<a href="mailto:noeliasotovega95@gmail.com"><img src="assets/contacto.svg" width="100%" alt="Si tu equipo necesita que la IA haga cosas —no solo que las diga—, hablemos. noeliasotovega95@gmail.com · in/noeliasotovega · noeliasotovega.tech"></a>
+<a href="mailto:noeliasotovega95@gmail.com"><picture>
+    <source media="(max-width: 700px)" srcset="assets/contacto-movil.svg">
+    <img src="assets/contacto.svg" width="100%" alt="Si tu equipo necesita que la IA haga cosas —no solo que las diga—, hablemos. noeliasotovega95@gmail.com · in/noeliasotovega · noeliasotovega.tech">
+  </picture></a>
 
 <p align="center">
   <a href="mailto:noeliasotovega95@gmail.com"><img src="assets/btn-escribeme.svg" height="44" alt="Escríbeme"></a>&nbsp;
   <a href="https://www.linkedin.com/in/noeliasotovega"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
   <a href="https://noeliasotovega.tech/cv/CV-Noelia-Soto-Vega.pdf"><img src="assets/btn-cv.svg" height="44" alt="Descargar CV"></a>
 </p>
+
+<details>
+<summary><b>In English</b></summary>
+
+<br>
+
+I'm an **AI Automation Engineer** based in Las Palmas de Gran Canaria (Spain), open to remote or hybrid roles.
+
+I design, build, test and deploy AI agents and automations with n8n, LLMs, APIs and Supabase:
+
+- **GEOR**, a WhatsApp AI agent, in production since September 2026: it replies to customers, understands voice notes, flags urgent cases to the team, sends reminders and a weekly report.
+- **GeorLuna**, an AI workspace for freelancers (clients, tasks, calendar, email, proposals and invoicing), in private beta.
+
+Before moving into AI, I spent five years in quality and operations in industry, so I start from how a process really works and where it fails.
+
+[Portfolio](https://noeliasotovega.tech) · [LinkedIn](https://www.linkedin.com/in/noeliasotovega) · [Email](mailto:noeliasotovega95@gmail.com)
+
+</details>
