@@ -67,6 +67,8 @@ Ejercicios y entregas del programa de [4Geeks Academy](https://4geeksacademy.com
 
 I'm an **AI Automation Engineer** based in Las Palmas de Gran Canaria (Spain), open to remote or hybrid roles.
 
+> **Languages:** I work in Spanish (native). My English is basic and I'm learning, so Spanish-speaking teams are the best fit.
+
 I design, build, test and deploy AI agents and automations with n8n, LLMs, APIs and Supabase:
 
 - **GEOR**, a WhatsApp AI agent, in production since September 2026: it replies to customers, understands voice notes, flags urgent cases to the team, sends reminders and a weekly report.
