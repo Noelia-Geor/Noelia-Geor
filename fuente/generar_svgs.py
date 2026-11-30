@@ -288,7 +288,7 @@ def geor():
         b.append(f'<rect x="{bx:.1f}" y="{py}" width="{bw:.1f}" height="{bh}" rx="14" fill="{NAVY2}" stroke="{LINE}" stroke-width="1.4" class="s s{i}"/>')
         tn, cl = TINT[tint]
         b.append(iconbox(k, n, bx + 16, py + 16, 38, tn, cl))
-        b.append(text(bx + 16, py + 78, E(t), "g", 16, 600, FG))
+        b.append(text(bx + 16, py + 78, E(t), "g", 15, 600, FG))
         for j, ln in enumerate(wrap(s, "g", 13.5, 400, bw - 30)):
             b.append(text(bx + 16, py + 99 + j * 18, E(ln), "g", 13.5, 400, FG3))
         if i < 5:
