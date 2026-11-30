@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Noelia Soto Vega, AI Automation Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F2E24"/>
+      <stop offset="1" stop-color="#1D4B3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <g stroke="#D9B45A" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M760 210 L850 130 L960 175 L1060 90 L1150 140"/>
+    <path d="M850 130 L905 60 L1060 90"/>
+    <path d="M960 175 L1000 235"/>
+  </g>
+  <g fill="#D9B45A">
+    <circle cx="760" cy="210" r="6" fill-opacity=".5"/>
+    <circle cx="850" cy="130" r="8"/>
+    <circle cx="960" cy="175" r="6" fill-opacity=".7"/>
+    <circle cx="1060" cy="90" r="9"/>
+    <circle cx="1150" cy="140" r="5" fill-opacity=".5"/>
+    <circle cx="905" cy="60" r="5" fill-opacity=".6"/>
+    <circle cx="1000" cy="235" r="5" fill-opacity=".5"/>
+  </g>
+  <text x="70" y="125" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#F6F1E4">Noelia Soto Vega</text>
+  <text x="72" y="172" font-family="'Segoe UI', Arial, sans-serif" font-size="26" fill="#D9B45A">AI Automation Engineer · Technical Founder</text>
+  <text x="72" y="214" font-family="'Segoe UI', Arial, sans-serif" font-size="19" fill="#CFE0D6">Agentes de IA, n8n y producto SaaS · Las Palmas de Gran Canaria · Remoto</text>
+</svg>
