@@ -545,19 +545,20 @@ def pill(b, X, Y, fs):
 def hero_chat():
     W, H = 1240, 680; X = 60; b = []
     chat_bg(b, W, H)
-    pill(b, X, 50, 12.5)
-    b.append(text(X, 150, "Noelia Soto Vega", "b", 40, 700, "#F3F6F7", -0.4))
-    b.append(f'<rect x="{X+1}" y="172" width="10" height="10" fill="{CYAN}"/>')
-    b.append(text(X + 21, 182, "AI AUTOMATION ENGINEER", "g", 14, 600, "#C9D6DD", 2.6))
+    b.append(text(X, 104, "Noelia Soto Vega", "b", 40, 700, "#F3F6F7", -0.4))
+    b.append(text(X, 138, "AI Automation Engineer", "g", 19, 500, CYAN))
     size = 54
     while tw("convierten conversaciones", "b", size, 800, -1.2) > 462: size -= 1
-    lh = round(size * 1.08); y0 = 262
+    lh = round(size * 1.08); y0 = 226
     b.append(text(X, y0, "Agentes de IA que", "b", size, 800, "#F3F6F7", -1.2))
     b.append(text(X, y0 + lh, "convierten conversaciones", "b", size, 800, "#F3F6F7", -1.2))
     b.append(text(X, y0 + 2 * lh, f'en <tspan fill="{CORAL}">acciones reales.</tspan>', "b", size, 800, "#F3F6F7", -1.2))
     y = y0 + 2 * lh + 50
     for ln in wrap("Un cliente escribe o manda un audio. El agente lo entiende, responde y deja el trabajo hecho en el negocio.", "g", 18.5, 400, 450):
         b.append(text(X, y, E(ln), "g", 18.5, 400, FG2)); y += 28
+    y += 18
+    b.append(f'<circle cx="{X+5}" cy="{y-5}" r="4.5" fill="{GREEN}"/><circle cx="{X+5}" cy="{y-5}" r="5" fill="none" stroke="{GREEN}" class="ring"/>')
+    b.append(text(X + 18, y, "Abierta a oportunidades · España, en remoto o híbrido", "g", 14.5, 400, FG2))
     b.append(text(X, H - 42, "Ejemplo de conversación con GEOR, el agente que tengo en producción.", "g", 13.5, 400, FG3))
     PX, PY = 552, 34
     PW, PH = build_phone(b, PX, PY)
@@ -572,10 +573,9 @@ def hero_chat():
 
 def hero_chat_movil():
     W = 720; X = 40; CW = W - 2 * X; b = []; body = []
-    y = pill(body, X, 44, 19) + 74
-    body.append(text(X, y, "Noelia Soto Vega", "b", 58, 700, "#F3F6F7", -0.6)); y += 42
-    body.append(f'<rect x="{X+1}" y="{y-15}" width="15" height="15" fill="{CYAN}"/>')
-    body.append(text(X + 28, y, "AI AUTOMATION ENGINEER", "g", 21, 600, "#C9D6DD", 3.4)); y += 96
+    y = 96
+    body.append(text(X, y, "Noelia Soto Vega", "b", 58, 700, "#F3F6F7", -0.6)); y += 46
+    body.append(text(X, y, "AI Automation Engineer", "g", 28, 500, CYAN)); y += 100
     size = 72
     while tw("convierten conversaciones", "b", size, 800, -1.6) > CW: size -= 1
     lh = round(size * 1.08)
@@ -585,6 +585,10 @@ def hero_chat_movil():
     y += 2 * lh + 66
     for ln in wrap("Un cliente escribe o manda un audio. El agente lo entiende, responde y deja el trabajo hecho en el negocio.", "g", 28, 400, CW):
         body.append(text(X, y, E(ln), "g", 28, 400, FG2)); y += 42
+    y += 22
+    body.append(f'<circle cx="{X+8}" cy="{y-8}" r="7" fill="{GREEN}"/>')
+    for ln in wrap("Abierta a oportunidades · España, en remoto o híbrido", "g", 22, 400, MCW - 30 if False else 610):
+        body.append(text(X + 26, y, E(ln), "g", 22, 400, FG2)); y += 32
     y += 30
     sc = 1.55; pw, ph = 322 * sc, 612 * sc
     tx = (W - pw) / 2; ty = y
@@ -594,11 +598,11 @@ def hero_chat_movil():
     cw2 = (CW - 20) / 2; hs = []
     tmp = []
     for i, a in enumerate(ACTS):
-        hs.append(act_card(tmp, *a[:6], 0, 0, cw2, 24, 19))
+        hs.append(act_card(tmp, *a[:6], 0, 0, cw2, 21.5, 19))
     rowh = [max(hs[0], hs[1]), max(hs[2], hs[3])]
     for i, a in enumerate(ACTS):
         r, c = divmod(i, 2)
-        act_card(body, *a[:6], X + c * (cw2 + 20), y + (rowh[0] + 20 if r else 0), cw2, 24, 19)
+        act_card(body, *a[:6], X + c * (cw2 + 20), y + (rowh[0] + 20 if r else 0), cw2, 21.5, 19)
     y += rowh[0] + rowh[1] + 20 + 54
     for ln in wrap("Ejemplo de conversación con GEOR, el agente que tengo en producción.", "g", 20, 400, CW):
         body.append(text(X, y, E(ln), "g", 20, 400, FG3)); y += 30
